@@ -1,0 +1,47 @@
+{
+ "info": {
+  "n_total": 284807,
+  "n_fraud": 492,
+  "n_train": 227845,
+  "n_test": 56962,
+  "fraud_train": 417,
+  "fraud_test": 75,
+  "split_time_s": 145248.0,
+  "fraud_rate_train": 0.001830191577607584,
+  "fraud_rate_test": 0.001316667251852112
+ },
+ "quality": {
+  "SMOTE": {
+   "dcr_median": 1.0944112539291382,
+   "dcr_copies": 0.031654676258992806,
+   "ks_mean": 0.04385291785001755
+  },
+  "cGAN": {
+   "dcr_median": 6.2591681480407715,
+   "dcr_copies": 0.0,
+   "ks_mean": 0.3999200463294983
+  },
+  "VAE": {
+   "dcr_median": 5.763364315032959,
+   "dcr_copies": 0.0,
+   "ks_mean": 0.09103117883205414
+  },
+  "CTGAN": {
+   "dcr_median": 20.344406127929688,
+   "dcr_copies": 0.0,
+   "ks_mean": 0.2890327572822571
+  }
+ },
+ "dcr_reference_real_test_fraud": 5.315853595733643,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "mults": [
+  1,
+  5,
+  20
+ ],
+ "eval_runtime_s": 57.255120038986206
+}

@@ -1,0 +1,75 @@
+{
+ "generators": [
+  {
+   "key": "Copies",
+   "label": "Plain copies (control)",
+   "about": "Repeats real frauds, adds nothing new. Shows how much of the gain is just giving fraud more weight.",
+   "kind": "copies"
+  },
+  {
+   "key": "SMOTE",
+   "label": "SMOTE",
+   "about": "Draws new frauds on the line between two similar real ones.",
+   "kind": "smote"
+  },
+  {
+   "key": "VAE",
+   "label": "VAE",
+   "about": "Learns a small, smooth map of fraud and decodes random points on it.",
+   "kind": "vae",
+   "file": "VAE.npz",
+   "pool": "VAE_rows.npy"
+  },
+  {
+   "key": "cGAN",
+   "label": "cGAN (first version)",
+   "about": "The conditional GAN of the progress report. It suffered from mode collapse.",
+   "kind": "gan",
+   "file": "cGAN.npz",
+   "pool": "cGAN_rows.npy"
+  },
+  {
+   "key": "cGAN-MBD",
+   "label": "cGAN + minibatch",
+   "about": "Conditional GAN whose critic can see when a whole batch looks alike.",
+   "kind": "gan",
+   "file": "cGAN-MBD.npz",
+   "pool": "cGAN-MBD_rows.npy"
+  },
+  {
+   "key": "WGAN-GP-long",
+   "label": "WGAN-GP",
+   "about": "Conditional Wasserstein GAN with gradient penalty, built to fix the first version's mode collapse.",
+   "kind": "gan",
+   "file": "WGAN-GP-long.npz",
+   "pool": "WGAN-GP-long_rows.npy"
+  },
+  {
+   "key": "CTGAN",
+   "label": "CTGAN (first version)",
+   "about": "The CTGAN of the progress report: fraud rows only, 300 epochs.",
+   "kind": "pool",
+   "file": "CTGAN.npy"
+  },
+  {
+   "key": "CTGAN-3000",
+   "label": "CTGAN (3,000 epochs)",
+   "about": "CTGAN on fraud rows only, trained ten times longer.",
+   "kind": "pool",
+   "file": "CTGAN-3000.npy"
+  },
+  {
+   "key": "CTGAN-2c-long",
+   "label": "CTGAN (two classes)",
+   "about": "CTGAN trained on fraud and normal rows, then asked for fraud.",
+   "kind": "pool",
+   "file": "CTGAN-2c-long.npy"
+  }
+ ],
+ "seeds": 10,
+ "distance_reference": 5.315853595733643,
+ "default": {
+  "generator": "VAE",
+  "amount": "20"
+ }
+}

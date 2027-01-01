@@ -1,0 +1,8 @@
+# Exact versions used for the experiments (Python 3.12)
+streamlit==1.69.0
+altair==6.4.0
+xgboost==3.4.1
+scikit-learn==1.9.1
+scipy==1.18.1
+numpy==2.5.5
+pandas==3.1.1

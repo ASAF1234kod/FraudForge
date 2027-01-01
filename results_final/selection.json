@@ -1,0 +1,30 @@
+{
+ "gan": "cGAN-MBD",
+ "ctgan": "CTGAN-2c-long",
+ "final_methods": [
+  "Copies",
+  "SMOTE",
+  "VAE",
+  "cGAN",
+  "cGAN-MBD",
+  "WGAN-GP-long",
+  "CTGAN",
+  "CTGAN-3000",
+  "CTGAN-2c-long"
+ ],
+ "amount": {
+  "Copies": "100",
+  "SMOTE": "20",
+  "VAE": "20",
+  "cGAN": "100",
+  "cGAN-MBD": "5",
+  "WGAN-GP-long": "20",
+  "CTGAN": "balanced",
+  "CTGAN-3000": "20",
+  "CTGAN-2c-long": "1"
+ },
+ "headline": {
+  "method": "VAE",
+  "amount": "20"
+ }
+}

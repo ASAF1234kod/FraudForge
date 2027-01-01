@@ -1,0 +1,13 @@
+# Forensic Ledger
+
+**Philosophy: evidence laid out on the table, read under a raking light.**
+
+Forensic Ledger treats every surface as an examination plate. Information comes as specimens: counted, measured, pinned in place and labelled with a quiet reference number. Space is the instrument. Wide white margins isolate each specimen so the eye takes it in alone. A strict grid of thin rules, like the ruled columns of an accountant's book, gives order without any decoration. Nothing floats freely; every mark sits on a line, in a column, at a coordinate. The result should feel meticulously crafted, the product of deep expertise and countless hours of patient arrangement.
+
+Color is scarce and loaded with meaning. The ground is plain white paper and the ink is near-black graphite. Exactly two signal inks exist. A deep signal red marks the real, rare and dangerous. A cold cobalt marks the made, the forged, the synthetic. A third tone, a faded amber, is kept for doubt and warning and appears sparingly. Because the inks are this rare, a single red dot in a field of grey carries the whole message. Every hue placement is a decision made with painstaking attention, never a fill.
+
+Scale works by extreme contrast. One enormous numeral, set in a confident serif, sits beside whisper-small monospaced annotations: specimen IDs, units, sample sizes. The middle register is almost absent. Rhythm comes from repetition: dense fields of identical small marks, rows of equal cells, ticks at regular intervals. Through accumulation these build meaning that rewards sustained looking. A plate is never crowded. A plate is never empty either; even the quiet areas carry a hairline rule or a faint grid that says *this was measured*.
+
+Composition is asymmetric but anchored. A heavy left column holds the claim, and a lighter field to the right holds the evidence. The two are separated by air, not by boxes. Cards, shadows, rounded corners and gradients are absent; borders exist only as hairlines with a purpose. Hierarchy reads as a sentence: the big number, then the single-line claim, then the small print that proves it. Each alignment must look like the result of countless refinements by a master typesetter.
+
+Text is a specimen label, not a paragraph. Use a serif for claims, a monospace for measurement and a plain sans only where something must be explained. Labels are uppercase and letter-spaced, as if stamped by a clerk. The work should look like a page torn from the notebook of an imaginary discipline that studies the invisible: master-level execution, nothing accidental, nothing generic, every pixel deliberate.

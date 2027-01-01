@@ -1,0 +1,11 @@
+.venv/
+node_modules/
+__pycache__/
+.DS_Store
+.claude/
+*.log
+results/log.txt
+results/gen_log.txt
+# over GitHub's 100 MB limit: unpack data/creditcard.csv.gz; the demo zip is under Releases
+data/creditcard.csv
+FraudForge_Demo.zip
