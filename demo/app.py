@@ -65,6 +65,7 @@ with t1:
     c[2].metric("False alarms", f"{a['false_alarms']}", f"{a['false_alarms']-b['false_alarms']:+d} vs real only", delta_color="inverse" if a["false_alarms"] != b["false_alarms"] else "off")
     c[3].metric("Precision", "–" if a["precision"] is None else f"{a['precision']:.0%}", None if None in (a["precision"], b["precision"]) else f"{100*(a['precision']-b['precision']):+.0f} pts vs real only",
                 delta_color="normal")
+    st.caption(f"These four numbers are one live run on this computer (seed {SEED}). The {E.manifest['seeds']}-seed averages below come from the saved experiment tables.")
     r = E.boot[(E.boot.method == skey) & (E.boot.amount == samount)].iloc[0]
     verdict = "above real data only" if r.d_real_lo > 0 else "below real data only" if r.d_real_hi < 0 else "not clearly different from real data only"
     st.markdown(f"**One run can be luck.** Over {E.manifest['seeds']} seeds {name} averages **{r.auprc:.3f}** AUPRC, {r.d_real:+.3f} against real data only "
